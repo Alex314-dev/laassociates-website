@@ -453,5 +453,27 @@
     "maps_url": "https://www.google.com/maps/search/?api=1&query=42.6852574,23.3302386",
     "added": "2026-11-10",
     "active": true
+  },
+  {
+    "id": "dyukyan-zhurnalist-sofia",
+    "name": "Дюкянъ – пл. Журналист",
+    "type": "shop",
+    "city": {
+      "bg": "София",
+      "en": "Sofia"
+    },
+    "address": {
+      "bg": "ул. „Елин Пелин“ 45, кв. Лозенец",
+      "en": "45 Elin Pelin St, Lozenets"
+    },
+    "lat": 42.6808743,
+    "lng": 23.3320265,
+    "description": {
+      "bg": "Квартален магазин за хранителни стоки на площад „Журналист“ в Лозенец.",
+      "en": "A neighbourhood convenience store on Zhurnalist Square in Lozenets."
+    },
+    "maps_url": "https://maps.google.com/?cid=555639356585542445",
+    "added": "2026-11-26",
+    "active": true
   }
 ]
