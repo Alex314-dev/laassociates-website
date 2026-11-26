@@ -48,7 +48,7 @@ directory sites as the best-corroborated result for a "LA Associates" search.
 | ~~**Exact product formats**~~ | ✅ done — 330 ml can, 24 units per case | Listed on both home pages and both product pages. |
 | **Product structured data** | `index.html`, `en/index.html`, both `guarana-antarctica/` pages — JSON-LD | Removed 2026-09-12: Google treats a `Product` without `offers`, `review` or `aggregateRating` as invalid. The drink is described as a `Brand` for now. Re-add `Product` with a real `Offer` (public price in BGN, availability) when the webshop launches — never with a placeholder price or invented reviews. |
 | **Where to buy — first places** | `data/stores.json`, then `python3 tools/build-stores.py` | The page is live but empty until the first stockists are added (it shows a "coming soon" note). See README → "Where to buy". |
-| **Product photo** | `assets/img/` + Portfolio `.product__visual img` | Replace the placeholder logo image with a real bottle/can photo. |
+| ~~**Product photo**~~ | ✅ done — can photo on both home pages, logo + photo gallery on both product pages | |
 
 ## Notes
 - The two language versions must be kept in sync — edit `index.html` (BG) and
