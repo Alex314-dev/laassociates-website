@@ -475,5 +475,49 @@
     "maps_url": "https://maps.google.com/?cid=555639356585542445",
     "added": "2026-11-26",
     "active": true
+  },
+  {
+    "id": "ali-baba-alabin-sofia",
+    "name": "Али Баба – ул. Алабин",
+    "type": "restaurant",
+    "city": {
+      "bg": "София",
+      "en": "Sofia"
+    },
+    "address": {
+      "bg": "ул. „Алабин“ 52, център",
+      "en": "52 Alabin St, city centre"
+    },
+    "lat": 42.6946963,
+    "lng": 23.3216213,
+    "description": {
+      "bg": "Кебап за вкъщи и за из път на ул. „Алабин“ в центъра на София.",
+      "en": "A takeaway kebab shop on Alabin Street in central Sofia."
+    },
+    "maps_url": "https://maps.google.com/?cid=1543351688132213044",
+    "added": "2026-12-05",
+    "active": true
+  },
+  {
+    "id": "ali-baba-2-sofia",
+    "name": "Али Баба 2",
+    "type": "restaurant",
+    "city": {
+      "bg": "София",
+      "en": "Sofia"
+    },
+    "address": {
+      "bg": "ул. „Св. Георги Софийски“ 26, кв. Крива река",
+      "en": "26 Sv. Georgi Sofiyski St, Kriva Reka"
+    },
+    "lat": 42.6861409,
+    "lng": 23.3072192,
+    "description": {
+      "bg": "Кебап за вкъщи на ул. „Св. Георги Софийски“ в кв. Крива река.",
+      "en": "A takeaway kebab shop on Sv. Georgi Sofiyski Street in Kriva Reka."
+    },
+    "maps_url": "https://maps.google.com/?cid=382530872691062292",
+    "added": "2026-12-05",
+    "active": true
   }
 ]
