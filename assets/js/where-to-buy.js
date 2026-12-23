@@ -212,20 +212,30 @@
     say(shown ? T.showing(shown, stores.length) : T.none);
   }
 
-  function chip(label, value) {
+  function chip(label, value, key) {
     var b = document.createElement("button");
     b.type = "button";
     b.className = "chip";
     b.textContent = label;
-    b.setAttribute("aria-pressed", value === filter.type ? "true" : "false");
+    b.setAttribute("aria-pressed", value === filter[key] ? "true" : "false");
     b.addEventListener("click", function () {
-      filter.type = value;
+      filter[key] = value;
       [].forEach.call(b.parentNode.children, function (c) {
         c.setAttribute("aria-pressed", c === b ? "true" : "false");
       });
       apply();
     });
     return b;
+  }
+
+  // options: [label, value] pairs; key: the filter they set
+  function chipGroup(name, key, options) {
+    var chips = document.createElement("div");
+    chips.className = "chips";
+    chips.setAttribute("role", "group");
+    chips.setAttribute("aria-label", name);
+    options.forEach(function (o) { chips.appendChild(chip(o[0], o[1], key)); });
+    tools.appendChild(chips);
   }
 
   var types = [];
@@ -238,43 +248,16 @@
   });
 
   if (tools) {
-    if (types.length > 1) {
-      var chips = document.createElement("div");
-      chips.className = "chips";
-      chips.setAttribute("role", "group");
-      chips.setAttribute("aria-label", T.types);
-      chips.appendChild(chip(T.all, "all"));
-      types.forEach(function (type) {
-        var sample = document.querySelector('.store[data-type="' + type + '"] .store__type');
-        chips.appendChild(chip(sample.textContent, type));
-      });
-      tools.appendChild(chips);
+    if (cityGroups.length > 1) {
+      chipGroup(T.city, "city", [[T.allCities, "all"]].concat(cityGroups.map(function (g) {
+        return [g.querySelector(".stores__city").firstChild.textContent.trim(), g.getAttribute("data-group")];
+      })));
     }
 
-    if (cityGroups.length > 1) {
-      var label = document.createElement("label");
-      label.className = "wtb__city";
-      var caption = document.createElement("span");
-      caption.className = "visually-hidden";
-      caption.textContent = T.city;
-      var select = document.createElement("select");
-      var any = document.createElement("option");
-      any.value = "all";
-      any.textContent = T.allCities;
-      select.appendChild(any);
-      cityGroups.forEach(function (g) {
-        var opt = document.createElement("option");
-        opt.value = g.getAttribute("data-group");
-        opt.textContent = g.querySelector(".stores__city").firstChild.textContent.trim();
-        select.appendChild(opt);
-      });
-      select.addEventListener("change", function () {
-        filter.city = select.value;
-        apply();
-      });
-      label.appendChild(caption);
-      label.appendChild(select);
-      tools.appendChild(label);
+    if (types.length > 1) {
+      chipGroup(T.types, "type", [[T.all, "all"]].concat(types.map(function (type) {
+        return [document.querySelector('.store[data-type="' + type + '"] .store__type').textContent, type];
+      })));
     }
 
     if (placed.length && mapEl && "geolocation" in navigator) {

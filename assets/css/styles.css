@@ -222,10 +222,6 @@ p  { margin: 0 0 1rem; }
 }
 .chip:hover { border-color: var(--brand); color: var(--brand); }
 .chip[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
-.wtb__city select {
-  font: inherit; font-size: .9rem; font-weight: 600; color: var(--ink); background: var(--bg);
-  border: 1px solid var(--line); border-radius: 999px; padding: .45rem 1rem; cursor: pointer; max-width: 100%;
-}
 .wtb__near { padding: .45rem 1.1rem; font-size: .9rem; margin-left: auto; }
 .wtb__status { min-height: 1.6em; margin: .4rem 0 .8rem; font-size: .92rem; color: var(--ink-soft); }
 .wtb__status:empty { min-height: 0; margin: 0; }
