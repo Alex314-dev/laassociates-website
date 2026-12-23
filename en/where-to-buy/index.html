@@ -73,7 +73,7 @@
     "@type": "ItemList",
     "@id": "https://laassociatesbg.com/en/where-to-buy/#places",
     "name": "Places selling Guaraná Antarctica",
-    "numberOfItems": 22,
+    "numberOfItems": 25,
     "mainEntityOfPage": {
       "@id": "https://laassociatesbg.com/en/where-to-buy/#webpage"
     },
@@ -575,6 +575,73 @@
           },
           "hasMap": "https://maps.google.com/?cid=382530872691062292"
         }
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "item": {
+          "@type": "Store",
+          "@id": "https://laassociatesbg.com/en/where-to-buy/#happy-market-bansko",
+          "name": "Happy Market",
+          "description": "A neighbourhood grocery shop in the Gramadeto area.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2 Strazhite St, Gramadeto",
+            "addressLocality": "Bansko",
+            "addressCountry": "BG"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.8269758,
+            "longitude": 23.4815101
+          },
+          "hasMap": "https://maps.google.com/?cid=14176590815662103316"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "item": {
+          "@type": "Store",
+          "@id": "https://laassociatesbg.com/en/where-to-buy/#aldo-supermarket-bansko",
+          "name": "Aldo Supermarket",
+          "description": "A supermarket of the ALDO chain on Nayden Gerov Street.",
+          "url": "https://aldo-bg.com/bg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1 Nayden Gerov St",
+            "addressLocality": "Bansko",
+            "addressCountry": "BG"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.8275871,
+            "longitude": 23.4804057
+          },
+          "hasMap": "https://maps.google.com/?cid=5037853933867511757"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "item": {
+          "@type": "Bakery",
+          "@id": "https://laassociatesbg.com/en/where-to-buy/#bake-point-bansko",
+          "name": "Bake Point Bansko",
+          "description": "A bakery on Pirin Street in the Gramadeto area.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "125 Pirin St, Gramadeto",
+            "addressLocality": "Bansko",
+            "addressCountry": "BG"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.8242633,
+            "longitude": 23.4777493
+          },
+          "hasMap": "https://maps.google.com/?cid=6459454804937833139"
+        }
       }
     ]
   }
@@ -621,7 +688,7 @@
       <div class="container hero__inner">
         <span class="eyebrow">Shops and venues</span>
         <h1>Where to buy Guaraná Antarctica</h1>
-        <p class="lead"><!-- STORES:SUMMARY -->Guaraná Antarctica is sold at 22 places in Sofia. Find the nearest one on the map or in the list below.<!-- /STORES:SUMMARY --></p>
+        <p class="lead"><!-- STORES:SUMMARY -->Guaraná Antarctica is sold at 25 places in 2 cities across Bulgaria. Find the nearest one on the map or in the list below.<!-- /STORES:SUMMARY --></p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#places">See the places</a>
           <a class="btn btn--ghost" href="#stock">I want to stock it</a>
@@ -844,9 +911,41 @@
           </li>
         </ul>
       </div>
+      <div class="stores__group" data-group="bansko">
+        <h3 class="stores__city">Bansko <span class="stores__count">3</span></h3>
+        <ul class="stores__list">
+          <li>
+            <article class="card store" id="aldo-supermarket-bansko" data-type="shop" data-city="bansko" data-lat="41.8275871" data-lng="23.4804057">
+              <span class="store__type">Shop</span>
+              <h4 class="store__name">Aldo Supermarket</h4>
+              <p class="store__addr">1 Nayden Gerov St, Bansko</p>
+              <p class="store__desc">A supermarket of the ALDO chain on Nayden Gerov Street.</p>
+              <p class="store__links"><a href="https://maps.google.com/?cid=5037853933867511757" target="_blank" rel="noopener">Open in Google Maps</a> <a href="https://aldo-bg.com/bg" target="_blank" rel="noopener">Website</a> <button class="store__show" type="button" hidden>Show on map</button></p>
+            </article>
+          </li>
+          <li>
+            <article class="card store" id="bake-point-bansko" data-type="bakery" data-city="bansko" data-lat="41.8242633" data-lng="23.4777493">
+              <span class="store__type">Bakery</span>
+              <h4 class="store__name">Bake Point Bansko</h4>
+              <p class="store__addr">125 Pirin St, Gramadeto, Bansko</p>
+              <p class="store__desc">A bakery on Pirin Street in the Gramadeto area.</p>
+              <p class="store__links"><a href="https://maps.google.com/?cid=6459454804937833139" target="_blank" rel="noopener">Open in Google Maps</a> <button class="store__show" type="button" hidden>Show on map</button></p>
+            </article>
+          </li>
+          <li>
+            <article class="card store" id="happy-market-bansko" data-type="shop" data-city="bansko" data-lat="41.8269758" data-lng="23.4815101">
+              <span class="store__type">Shop</span>
+              <h4 class="store__name">Happy Market</h4>
+              <p class="store__addr">2 Strazhite St, Gramadeto, Bansko</p>
+              <p class="store__desc">A neighbourhood grocery shop in the Gramadeto area.</p>
+              <p class="store__links"><a href="https://maps.google.com/?cid=14176590815662103316" target="_blank" rel="noopener">Open in Google Maps</a> <button class="store__show" type="button" hidden>Show on map</button></p>
+            </article>
+          </li>
+        </ul>
+      </div>
       <!-- /STORES:LIST -->
         </div>
-        <p class="wtb__updated">Last updated: <!-- STORES:UPDATED --><time datetime="2026-12-05">5 December 2026</time><!-- /STORES:UPDATED --></p>
+        <p class="wtb__updated">Last updated: <!-- STORES:UPDATED --><time datetime="2026-12-23">23 December 2026</time><!-- /STORES:UPDATED --></p>
       </div>
     </section>
 

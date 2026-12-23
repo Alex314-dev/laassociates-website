@@ -519,5 +519,72 @@
     "maps_url": "https://maps.google.com/?cid=382530872691062292",
     "added": "2026-12-05",
     "active": true
+  },
+  {
+    "id": "happy-market-bansko",
+    "name": "Happy Market",
+    "type": "shop",
+    "city": {
+      "bg": "Банско",
+      "en": "Bansko"
+    },
+    "address": {
+      "bg": "ул. „Стражите“ 2, кв. Грамадето",
+      "en": "2 Strazhite St, Gramadeto"
+    },
+    "lat": 41.8269758,
+    "lng": 23.4815101,
+    "description": {
+      "bg": "Квартален магазин за хранителни стоки в кв. Грамадето.",
+      "en": "A neighbourhood grocery shop in the Gramadeto area."
+    },
+    "maps_url": "https://maps.google.com/?cid=14176590815662103316",
+    "added": "2026-12-23",
+    "active": true
+  },
+  {
+    "id": "aldo-supermarket-bansko",
+    "name": "Aldo Supermarket",
+    "type": "shop",
+    "city": {
+      "bg": "Банско",
+      "en": "Bansko"
+    },
+    "address": {
+      "bg": "ул. „Найден Геров“ 1",
+      "en": "1 Nayden Gerov St"
+    },
+    "lat": 41.8275871,
+    "lng": 23.4804057,
+    "description": {
+      "bg": "Супермаркет от веригата АЛДО на ул. „Найден Геров“.",
+      "en": "A supermarket of the ALDO chain on Nayden Gerov Street."
+    },
+    "website": "https://aldo-bg.com/bg",
+    "maps_url": "https://maps.google.com/?cid=5037853933867511757",
+    "added": "2026-12-23",
+    "active": true
+  },
+  {
+    "id": "bake-point-bansko",
+    "name": "Bake Point Bansko",
+    "type": "bakery",
+    "city": {
+      "bg": "Банско",
+      "en": "Bansko"
+    },
+    "address": {
+      "bg": "ул. „Пирин“ 125, кв. Грамадето",
+      "en": "125 Pirin St, Gramadeto"
+    },
+    "lat": 41.8242633,
+    "lng": 23.4777493,
+    "description": {
+      "bg": "Пекарна на ул. „Пирин“ в кв. Грамадето.",
+      "en": "A bakery on Pirin Street in the Gramadeto area."
+    },
+    "maps_url": "https://maps.google.com/?cid=6459454804937833139",
+    "added": "2026-12-23",
+    "active": true
   }
 ]
